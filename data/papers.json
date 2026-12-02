@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-10",
+ "last_run": "2026-12-02",
  "papers": [
   {
    "pmid": "42497798",
@@ -495,6 +495,28 @@
    "abstract": "OBJECTIVE: EDs have long been considered a potential source of eye and tissue  donors, but no specific evidence to support this was identified in the Australian setting. The present study aims to bridge that knowledge gap, by analysing medical and social histories of those who have died over a 5 year period so as to determine donation eligibility in this population. METHODS: A retrospective audit was undertaken of all patients who died within the Royal Melbourne Hospital ED between 2010 and 2014. ED records, pharmacy records and electronic medical histories were audited for the presence of eye and tissue donation exclusion criteria and the distribution of these criteria within the target population. RESULTS: Over the 5 year period, of 326 deaths that occurred in the ED, one third was suitable for eye donation (n = 106) and one in seven (n = 45) for tissue donation. Of the age appropriate patients, five criteria were identified that excluded up to 85% of the population not eligible to donate. These were: haematological malignancies, neurodegenerative conditions, non-haematological malignancies, chronic renal failure and eye disease. CONCLUSION: The present study has identified a large pool of potential eye and tissue donors; a pool mostly unrecognised by emergency clinicians. An extensive list of exclusion criteria restricts donor potential. However, the present study has identified that only five fundamentally limit donation in the ED population. Utilisation of this knowledge will allow for the development of clinical triggers that will improve identification, and increase realisation, of potential donors.",
    "sort": "2016-06-00",
    "edat": "2016/06/03 06:00"
+  },
+  {
+   "pmid": "43098056",
+   "title": "Feeling Lost: Family perceptions of gaps in bereavement care following a child's  sudden and unexpected death in the PICU",
+   "authors": "Jolly AN, Butler AE, Erickson S, Sharbanee J, Higgins K, Atkinson D, et al",
+   "journal": "Intensive Crit Care Nurs",
+   "loc": "2026 Nov 26;99:104626",
+   "doi": "10.1016/j.iccn.2026.104626",
+   "abstract": "INTRODUCTION: A minority of families experience the death of a child in a  Paediatric Intensive Care Unit (PICU) setting from unexpected causes, such as sepsis, or trauma. For these families, the sudden shock of their child's death can increase the likelihood of complex grief responses, such as post-traumatic stress and prolonged grief disorder. However, systematic bereavement follow-up services to support their grief are currently lacking. AIM: To understand family perspectives on gaps in bereavement support to inform the development of a PICU bereavement service. METHODS: A single site qualitative study was conducted following a constructivist approach, underpinned by meaning reconstruction theory. Adult relatives of children who had died unexpectedly in the PICU in the past five years participated in semi-structured focus groups and interviews. Data analysis followed a thematic approach. FINDINGS: Fifteen participants (four fathers, 10 mothers and one close family friend) participated in two focus groups and two interviews. Six themes were developed around a central concept of feeling lost: 1) harmful communication, 2) unresolved grief roadblocks, 3) searching and finding nothing, 4) coronial complexities, 5) financial burden, and 6) caregivers needing care. CONCLUSION: Families felt lost following their child's unexpected death, and bereavement care was fragmented, difficult to find and often unsuitable. Further research and service improvements are needed to better support all family members after the unexpected death of a child in a PICU. IMPLICATIONS FOR CLINICAL PRACTICE: Clinicians should establish trusting relationships with families before initiating bereavement contact, and ensure communication is agreed upon. Families may benefit from alternatives to medical bereavement meetings held in hospital to unpack their questions and concerns. Clinicians should provide practical guidance on navigating available grief supports, considering all family members' needs while acknowledging financial constraints. Many families find the coronial process challenging and require ongoing support.",
+   "sort": "2026-11-26",
+   "edat": "2026/11/26 23:35"
+  },
+  {
+   "pmid": "43083859",
+   "title": "Runx3 dosage determines liver-resident memory T cell fate",
+   "authors": "Dosser JA, Evrard M, Lee HJ, Quon S, Li S, Schroder J, et al",
+   "journal": "J Exp Med",
+   "loc": "2026 Dec 7;223(12)",
+   "doi": "10.1084/jem.20260422",
+   "abstract": "Tissue-resident memory T (TRM) cells adopt distinct residency programs across  organs, yet the transcriptional logic that separates epithelial and non-epithelial TRM identities is not well defined. Runx3 promotes epithelial TRM differentiation by enabling TGFbeta responsiveness, but since TGFbeta is dispensable for liver TRM formation, it has been unclear whether Runx3 is required. Enforced Runx3 expression, while enhancing epithelial CD103+ TRM formation, impaired liver TRM development and was accompanied by reduced expression of LFA-1 and CD122, key mediators of liver residency. Although the liver TRM impairment was TGFbeta independent and rescued by restoring LFA-1 expression, elevated Runx3 expression diverted cells toward a TGFbeta-dependent CD103+ liver TRM state resembling human CD103+ TRM cells enriched in fibrotic liver disease. Together, these findings establish Runx3 dosage as a key determinant of tissue-specific TRM fate and reveal that liver TRM cells operate under transcriptional constraints distinct from epithelial TRM subsets.",
+   "sort": "2026-12-07",
+   "edat": "2026/11/25 11:32"
   }
  ]
 }
